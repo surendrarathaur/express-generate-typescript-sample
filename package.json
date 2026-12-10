@@ -37,7 +37,7 @@
     "@types/morgan": "^1.9.9",
     "@types/node": "^20.19.43",
     "cross-env": "^10.1.0",
-    "rimraf": "^5.0.7",
+    "rimraf": "^6.1.4",
     "tsx": "^4.15.7",
     "typescript": "^5.5.2"
   }
